@@ -3,7 +3,7 @@
  ## I'm Khamis Mgofi 👋
  Aspiring Full-stack Ai Engineer Python | Machine learning | Data Analysis | Deep learning Creating real-world Ai projects and learning continuously 
 
-🎓 Computer Science student & Backend Developer  
+🎓 Electronics and telecommunication student & Backend Developer  
 🏢 Working on **Neural Task** @ Fluxbuilders  AI4HEALTH
 🌍 Passionate about Python, FastAPI, and AI in Healthcare  
 📚 Currently learning: Full Stack Development (React + FastAPI)
@@ -29,4 +29,4 @@
 
 ## 📫 Connect With Me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/YOUR-PROFILE)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/khamisi-mgofi-2a1ba3389?utm_source=share_via&utm_content=profile&utm_medium=member_android)
