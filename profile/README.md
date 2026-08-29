@@ -15,11 +15,11 @@
 ## 👨🏽‍💻 About Me
 
 - 🎓 Electronics and Telecommunication Engineering (ETE) student at **Mbeya University of Science and Technology (MUST)**, Tanzania
-- 💼 Backend Developer at **Fluxbuilders**, working on **NT-2026** — a production AI task management system
-- 🧠 Currently building **agentic AI** systems — conversational agents that respond to customers in real time instead of leaving them waiting
-- 🐍 Lead a **Python study group** — teaching and learning in the same breath
+- 💼 Backend Developer at **Fluxbuilders**, working on **NT-2026** A production AI task management system
+- 🧠 Currently building **agentic AI** systems conversational agents that respond to customers in real time instead of leaving them waiting
+- 🐍 Lead a **Python study group** Teaching and learning in the same breath
 - 🤝 Member of the **AI and Signaling Hub**, a youth tech club focused on data science and web development
-- 🌍 Interested in building software that solves real, local problems — not just tech for its own sake
+- 🌍 Interested in building software that solves real, local problems not just tech for its own sake
 - 🎯 Long-term goal: become an expert software developer and technology innovator
 
 ---
@@ -51,14 +51,14 @@
   <tr>
     <td width="50%">
       <h3>🤖 MtejaAI</h3>
-      <p>An agentic customer-response platform for small businesses. Classifies incoming SMS/email as genuine customer inquiries, and lets an AI agent hold a real conversation with customers — with human handoff when it's out of scope.</p>
+      <p>An agentic customer-response platform for small businesses. Classifies incoming SMS/email as genuine customer inquiries, and lets an AI agent hold a real conversation with customers with human handoff when it's out of scope.</p>
       <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
       <img src="https://img.shields.io/badge/PostgreSQL-336791?style=flat-square&logo=postgresql&logoColor=white" />
       <img src="https://img.shields.io/badge/LLM%20API-black?style=flat-square" />
     </td>
     <td width="50%">
       <h3>🛒 ECP-2025</h3>
-      <p>A full-stack e-commerce platform built with a university team — browsing, cart, checkout, and an admin panel, following a layered FastAPI + React architecture.</p>
+      <p>A full-stack e-commerce platform built with a university team. Browsing, cart, checkout, and an admin panel, following a layered FastAPI + React architecture.</p>
       <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
       <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" />
       <img src="https://img.shields.io/badge/PostgreSQL-336791?style=flat-square&logo=postgresql&logoColor=white" />
@@ -67,7 +67,7 @@
   <tr>
     <td width="50%">
       <h3>🏢 SmartRent</h3>
-      <p>A property management web app built for a family rental business — tracking tenants, units, and payments in one place.</p>
+      <p>A property management web app built for a family rental business tracking tenants, units, and payments in one place.</p>
       <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
       <img src="https://img.shields.io/badge/PostgreSQL-336791?style=flat-square&logo=postgresql&logoColor=white" />
     </td>
